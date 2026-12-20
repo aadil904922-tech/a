@@ -1,0 +1,6 @@
+{
+  "name": "Antara OS",
+  "description": "Personal spatial AI operating system featuring interactive Genie 4 worlds, dream and memory journaling, an inner-thought companion, career life simulator, encrypted 10-year time capsule vault, and pantry cookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
